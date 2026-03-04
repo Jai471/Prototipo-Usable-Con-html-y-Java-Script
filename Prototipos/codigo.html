@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Prototype</title>
+  <link rel="stylesheet" href="codigo.css">
+</head>
+
+<body>
+
+  <div class="login-container" id="loginView">
+    <h2>Hospital - Inicio de Sesión</h2>
+
+    <div class="form-group">
+      <label>Usuario</label>
+      <input type="text" id="usuario" placeholder="Ej: admin">
+    </div>
+
+    <div class="form-group">
+      <label>Contraseña</label>
+      <input type="password" id="password" placeholder="1234">
+    </div>
+
+    <button class="btn-login" onclick="login()">Ingresar</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" style="display:none;">
+    <div class="topbar">
+      <span id="tituloRol"></span>
+      <button onclick="logout()">Cerrar sesión</button>
+    </div>
+
+    <div class="menu" id="menuOpciones"></div>
+    <div id="contenido"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast"></div>
+
+  <script src="codigo.js"></script>
+
+</body>
+
+</html>
